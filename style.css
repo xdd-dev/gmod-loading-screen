@@ -1,0 +1,460 @@
+:root {
+  --bg-base: #090a10;
+  --accent-500: #8b5cf6;
+  --accent-400: #a78bfa;
+  --accent-300: #c4b5fd;
+  --mode-accent: #a78bfa;
+
+  /* 高透明轻盈毛玻璃与克制圆角 */
+  --glass-bg: rgba(16, 17, 29, 0.28);
+  --glass-bg-tip: rgba(255, 255, 255, 0.055);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-soft: rgba(196, 181, 253, 0.18);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.13);
+  --glass-shadow: 0 20px 56px rgba(0, 0, 0, 0.34);
+
+  --radius-xl: 22px;
+  --radius-md: 15px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --text-primary: #ffffff;
+  --text-body: rgba(236, 238, 248, 0.9);
+  --text-muted: rgba(186, 190, 212, 0.82);
+  --text-dim: rgba(255, 255, 255, 0.42);
+  --track-bg: rgba(255, 255, 255, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #090a10;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+}
+
+/* ===== 背景层（清晰透亮，突出高透明毛玻璃折射质感） ===== */
+.bg-stage {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: #090a10;
+  background: var(--bg-base);
+}
+
+.bg-image {
+  position: absolute;
+  top: -3%;
+  right: -3%;
+  bottom: -3%;
+  left: -3%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  filter: saturate(0.88) contrast(1.05) brightness(0.82);
+  transform: scale(1.04);
+  transition: opacity 0.45s ease;
+}
+
+.bg-image.is-loaded {
+  opacity: 0.48;
+}
+
+.bg-vignette {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background:
+    linear-gradient(110deg, rgba(10, 11, 20, 0.72) 0%, rgba(11, 12, 22, 0.48) 52%, rgba(12, 13, 24, 0.44) 100%),
+    linear-gradient(180deg, rgba(9, 10, 18, 0.36) 0%, rgba(9, 10, 18, 0.14) 44%, rgba(9, 10, 18, 0.78) 100%);
+}
+
+.bg-glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background:
+    radial-gradient(ellipse 50% 44% at 16% 24%, rgba(139, 92, 246, 0.18) 0%, rgba(139, 92, 246, 0) 70%),
+    radial-gradient(ellipse 46% 42% at 84% 24%, rgba(124, 58, 237, 0.16) 0%, rgba(124, 58, 237, 0) 72%);
+  transition: background 0.5s ease;
+}
+
+/* ===== 主视口布局（还原参考图舒展呼吸感） ===== */
+.viewport {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 10.5vh 7vw 6.4vh 7vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 5vw;
+  width: 100%;
+}
+
+/* ===== 左侧主信息区（无外框，直接悬浮于暗角背景之上，层级舒展） ===== */
+.hero-glass-panel {
+  flex: 1 1 auto;
+  max-width: 560px;
+  padding: 6px 0 0 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-size: clamp(12px, 0.78vw, 13.5px);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #c4b5fd;
+  color: var(--accent-300);
+  margin-bottom: 14px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.mode-title {
+  font-size: 56px;
+  font-size: clamp(44px, 4.3vw, 66px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+  text-shadow: 0 6px 28px rgba(0, 0, 0, 0.48);
+}
+
+.map-subtitle {
+  font-size: 18px;
+  font-size: clamp(16px, 1.22vw, 20px);
+  font-weight: 400;
+  color: rgba(204, 208, 226, 0.86);
+  margin-bottom: 36px;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+}
+
+.mode-description {
+  font-size: 16px;
+  font-size: clamp(15px, 1.08vw, 17.5px);
+  font-weight: 400;
+  line-height: 1.82;
+  color: rgba(238, 240, 250, 0.9);
+  max-width: 500px;
+  margin-bottom: 34px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.48);
+}
+
+/* 独立悬浮的高透明毛玻璃提示卡（与右侧预览卡遥相呼应） */
+.tip-card {
+  width: 100%;
+  max-width: 470px;
+  background: rgba(16, 17, 29, 0.34);
+  border: 1px solid rgba(196, 181, 253, 0.22);
+  border-radius: 16px;
+  padding: 18px 22px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13), 0 16px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+}
+
+.tip-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #c4b5fd;
+  color: var(--accent-300);
+  margin-bottom: 8px;
+}
+
+.tip-text {
+  font-size: 14.5px;
+  font-size: clamp(13.5px, 0.94vw, 15px);
+  line-height: 1.62;
+  color: #f4f5fc;
+  min-height: 24px;
+  transition: opacity 0.25s ease;
+}
+
+.tip-text.is-fading {
+  opacity: 0;
+}
+
+/* ===== 右侧高透明地图预览卡（同心圆角，无多余嵌套边框） ===== */
+.preview-card {
+  flex: 0 0 auto;
+  width: 370px;
+  width: clamp(310px, 24.5vw, 416px);
+  padding: 10px 10px 12px 10px;
+  background: rgba(16, 17, 29, 0.3);
+  background: var(--glass-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.13), 0 20px 56px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+}
+
+.preview-media {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 88%;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #1b182e 0%, #11121d 100%);
+  overflow: hidden;
+}
+
+.preview-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 1;
+  transition: opacity 0.35s ease;
+}
+
+.preview-img.is-loading {
+  opacity: 0;
+}
+
+.preview-shade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 11, 18, 0.14) 0%,
+    rgba(10, 11, 18, 0) 40%,
+    rgba(10, 11, 18, 0.24) 100%
+  );
+}
+
+/* 左上角紫框毛玻璃像素徽章 */
+.mode-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 60px;
+  height: 60px;
+  width: clamp(54px, 3.9vw, 64px);
+  height: clamp(54px, 3.9vw, 64px);
+  border-radius: 14px;
+  background: rgba(24, 22, 38, 0.62);
+  border: 2px solid rgba(168, 85, 247, 0.92);
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.4),
+    0 0 16px rgba(157, 92, 255, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.mode-badge svg {
+  width: 72%;
+  height: 72%;
+  display: block;
+}
+
+/* 卡片底部极简快捷指令行（无溢出截断、无过度装饰） */
+.command-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 8px 2px 8px;
+}
+
+.cmd-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.cmd-key {
+  font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-size: clamp(12px, 0.8vw, 13.5px);
+  font-weight: 700;
+  color: #c4b5fd;
+}
+
+.cmd-label {
+  font-size: 13px;
+  font-size: clamp(12px, 0.8vw, 13.5px);
+  color: rgba(226, 229, 242, 0.88);
+}
+
+/* ===== 底部进度区（去除厚重外框与胶囊边界，轻盈通透） ===== */
+.progress-footer {
+  width: 100%;
+  margin-top: auto;
+  padding-bottom: 14px;
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.stage-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+.stage-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12.5px;
+  font-size: clamp(11.5px, 0.76vw, 13px);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transition: color 0.25s ease;
+}
+
+.stage-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.stage-item.is-done {
+  color: #c4b5fd;
+}
+
+.stage-item.is-done .stage-dot {
+  background-color: #a78bfa;
+  box-shadow: 0 0 6px rgba(167, 139, 250, 0.65);
+}
+
+.stage-item.is-active {
+  color: #ffffff;
+}
+
+.stage-item.is-active .stage-dot {
+  background-color: #e4d8ff;
+  box-shadow: 0 0 10px rgba(216, 196, 255, 0.95);
+  transform: scale(1.1);
+}
+
+.stage-item.is-pending {
+  color: var(--text-dim);
+}
+
+.stage-item.is-pending .stage-dot {
+  background-color: rgba(255, 255, 255, 0.26);
+}
+
+.progress-percent {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgba(212, 202, 255, 0.85);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  background: var(--track-bg);
+  overflow: hidden;
+  position: relative;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 6%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7c3aed 0%, #a78bfa 62%, #dfd2ff 100%);
+  box-shadow: 0 0 14px rgba(167, 139, 250, 0.6);
+  transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 底部状态明细（避开右下角 GMod 原生插件挂载框） */
+.status-detail {
+  margin-top: 10px;
+  font-size: 13px;
+  font-size: clamp(12px, 0.82vw, 13.5px);
+  color: rgba(182, 186, 208, 0.86);
+  max-width: 72%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===== 窄屏自适应 ===== */
+@media (max-width: 960px) {
+  .viewport {
+    padding: 6vh 6vw 5vh 6vw;
+  }
+
+  .hero-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-glass-panel {
+    max-width: 100%;
+  }
+
+  .preview-card {
+    width: min(380px, 100%);
+  }
+
+  .status-detail {
+    max-width: 100%;
+  }
+}
