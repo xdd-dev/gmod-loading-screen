@@ -6,7 +6,7 @@ window.LOADING_CONFIG = {
   "brandEyebrow": "测试服务器",
   "preferCustomEyebrow": false,
   "tipRotateIntervalMs": 6500,
-  "defaultPreviewMode": "sandbox",
+  "defaultPreviewMode": "bedwars",
   "globalCommands": [
     {
       "key": "!rtv",
@@ -240,7 +240,7 @@ window.LOADING_CONFIG = {
         "bw_island_v1"
       ],
       "mapCount": 1,
-      "playCount": 3,
+      "playCount": 6,
       "summary": "经典四队空岛对抗！收集铜/银/金资源购买装备，保护己方床铺并摧毁敌人的床以淘汰对手。",
       "overview": "玩家将被分为红、黄、绿、蓝四个队伍。只要己方的床完好，阵亡后即可无限复活；一旦床被拆毁，你将失去重生能力，最后一个存活的队伍获胜。",
       "description": "经典四队空岛对抗！收集铜/银/金资源购买装备，保护己方床铺并摧毁敌人的床以淘汰对手。",

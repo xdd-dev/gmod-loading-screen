@@ -28,19 +28,35 @@
 
   <!-- 主视口容器 -->
   <main class="viewport">
-    <!-- 上半区：左侧无外框舒展主信息 + 右侧地图预览毛玻璃卡 -->
+    <!-- 上半区：左侧舒展主信息 + 右侧地图预览毛玻璃卡 -->
     <section class="hero-row">
       <article class="hero-glass-panel">
-        <div id="server-eyebrow" class="eyebrow">测试服务器 · 休闲创造</div>
+        <!-- 头像与服务器眉标同行，减少纵向堆叠 -->
+        <div class="brand-row">
+          <img class="brand-avatar" src="assets/images/qq_avatar.jpg" alt="服主头像" />
+          <div id="server-eyebrow" class="eyebrow">测试服务器 · 休闲创造</div>
+        </div>
+
         <h1 id="mode-title" class="mode-title">沙盒模式</h1>
         <p id="map-subtitle" class="map-subtitle">正在加载 经典建造场 · gm_construct</p>
         <p id="mode-description" class="mode-description">
           自由生成道具、实体与载具，使用物理枪与工具枪随心搭建机关或与好友一起整活。
         </p>
 
-        <div class="tip-card" role="note" aria-label="游戏小贴士">
-          <div id="tip-label" class="tip-label">提示</div>
-          <div id="tip-text" class="tip-text">在聊天框输入 !rtv 可发起全服投票，随时切换其他玩法模式。</div>
+        <!-- 提示卡与 QQ 群二维码横向并排，打破纵向堆叠 -->
+        <div class="left-cards-row">
+          <div class="tip-card" role="note" aria-label="游戏小贴士">
+            <div id="tip-label" class="tip-label">提示</div>
+            <div id="tip-text" class="tip-text">在聊天框输入 !rtv 可发起全服投票，随时切换其他玩法模式。</div>
+          </div>
+
+          <div class="qq-card" aria-label="QQ 交流群二维码">
+            <img class="qq-qr-img" src="assets/images/qq_qr.png" alt="QQ 群二维码" />
+            <div class="qq-meta">
+              <div class="qq-title">QQ 交流群</div>
+              <div class="qq-desc">扫码进群开黑</div>
+            </div>
+          </div>
         </div>
       </article>
 
