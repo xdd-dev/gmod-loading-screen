@@ -40,7 +40,7 @@ window.LOADING_CONFIG = {
   "mapImages": {
     "gm_construct": "assets/images/thumb/sandbox_construct.jpg",
     "gm_flatgrass": "assets/images/thumb/sandbox_construct.jpg",
-    "bw_island_v1": "assets/images/thumb/bedwars_island.jpg",
+    "bw_island_v1": "assets/images/covers/bedwars.jpg",
     "gm_construct_backrooms": "assets/images/thumb/gm_construct_backrooms.jpg",
     "wa_harmonics_b1": "assets/images/thumb/wa_harmonics_b1.jpg",
     "jazz_bar": "assets/images/thumb/jazz_bg.jpg",
@@ -106,6 +106,14 @@ window.LOADING_CONFIG = {
       "mode": "terrortown"
     },
     {
+      "prefix": "eft_",
+      "mode": "extremefootballthrowdown"
+    },
+    {
+      "prefix": "xft_",
+      "mode": "extremefootballthrowdown"
+    },
+    {
       "prefix": "gm_",
       "mode": "sandbox"
     }
@@ -139,7 +147,10 @@ window.LOADING_CONFIG = {
     "潜水员大战鲨鱼": "diversvssharks",
     "fazbearshunt": "fazbearshunt",
     "fazbear's hunt": "fazbearshunt",
-    "费斯熊狩猎": "fazbearshunt"
+    "费斯熊狩猎": "fazbearshunt",
+    "extremefootballthrowdown": "extremefootballthrowdown",
+    "extreme football throwdown": "extremefootballthrowdown",
+    "极限橄榄球大乱斗": "extremefootballthrowdown"
   },
   "modes": {
     "sandbox": {
@@ -299,8 +310,8 @@ window.LOADING_CONFIG = {
         "商店仅在各自队伍出生点的购买区域内才可正常购买道具。",
         "前期优先用方块围住己方床铺，再争夺中岛高级资源。"
       ],
-      "previewImage": "assets/images/thumb/bedwars_island.jpg",
-      "backgroundImage": "assets/images/bedwars_island.jpg",
+      "previewImage": "assets/images/covers/bedwars.jpg",
+      "backgroundImage": "assets/images/covers/bedwars.jpg",
       "workshopId": "2802589859"
     },
     "backrooms_survival": {
@@ -793,15 +804,15 @@ window.LOADING_CONFIG = {
       "recPlayers": "2 - 16 人",
       "duration": "10 - 15 分钟",
       "installed": true,
-      "ready": false,
+      "ready": true,
       "source": "multimode_hub",
       "entryMap": "",
       "availableMaps": [],
       "mapCount": 0,
       "playCount": 0,
-      "summary": "跑酷者冲刺闯关、死神操控致命机关！已内置汉化框架，放入 deathrun_* 地图后自动解锁投票。",
+      "summary": "跑酷者冲刺闯关、死神操控致命机关！已内置 20 张热门死亡跑酷地图与汉化框架。",
       "overview": "少数玩家扮演死神在玻璃廊道中触发各类陷阱，其余跑酷者凭借身法与连跳冲破障碍，抵达终点反杀死神即可赢得胜利。",
-      "description": "跑酷者冲刺闯关、死神操控致命机关！已内置汉化框架，放入 deathrun_* 地图后自动解锁投票。",
+      "description": "跑酷者冲刺闯关、死神操控致命机关！已内置 20 张热门死亡跑酷地图与汉化框架。",
       "tags": [
         "身法跑酷",
         "机关博弈",
@@ -856,8 +867,8 @@ window.LOADING_CONFIG = {
       "tips": [
         "当前服务器暂未安装 deathrun_* 地图，暂不参与 RTV 投票。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/sandbox_construct.jpg",
+      "previewImage": "assets/images/covers/deathrun.jpg",
+      "backgroundImage": "assets/images/covers/deathrun.jpg",
       "workshopId": ""
     },
     "terrortown": {
@@ -870,15 +881,15 @@ window.LOADING_CONFIG = {
       "recPlayers": "4 - 16 人",
       "duration": "10 - 20 分钟",
       "installed": true,
-      "ready": false,
+      "ready": true,
       "source": "multimode_hub",
       "entryMap": "",
       "availableMaps": [],
       "mapCount": 0,
       "playCount": 0,
-      "summary": "经典社交推理狼人杀玩法！平民与侦探揪出潜伏的叛徒，放入 ttt_* 地图后自动解锁投票。",
+      "summary": "经典社交推理狼人杀玩法！平民与侦探揪出潜伏的叛徒，已内置 3 张经典 TTT 地图。",
       "overview": "每局秘密分配平民、侦探与叛徒身份。叛徒需利用特殊装备暗中清除所有人，平民与侦探则通过验尸线索与语音交流推理真凶。",
-      "description": "经典社交推理狼人杀玩法！平民与侦探揪出潜伏的叛徒，放入 ttt_* 地图后自动解锁投票。",
+      "description": "经典社交推理狼人杀玩法！平民与侦探揪出潜伏的叛徒，已内置 3 张经典 TTT 地图。",
       "tags": [
         "身份推理",
         "叛徒装备",
@@ -933,8 +944,8 @@ window.LOADING_CONFIG = {
       "tips": [
         "当前服务器暂未安装 ttt_* 地图，暂不参与 RTV 投票。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/sandbox_construct.jpg",
+      "previewImage": "assets/images/covers/terrortown.jpg",
+      "backgroundImage": "assets/images/covers/terrortown.jpg",
       "workshopId": ""
     },
     "fazbearshunt": {
@@ -1010,6 +1021,63 @@ window.LOADING_CONFIG = {
       "previewImage": "assets/images/thumb/fazbear_bg.jpg",
       "backgroundImage": "assets/images/fazbear_bg.jpg",
       "workshopId": "3349811879"
+    },
+    "extremefootballthrowdown": {
+      "id": "extremefootballthrowdown",
+      "badge": "EFT",
+      "name": "极限橄榄球大乱斗",
+      "subtitle": "Extreme Football Throwdown · 无规则暴力橄榄球",
+      "category": "竞技 PVP",
+      "accent": "#f97316",
+      "recPlayers": "2 - 16 人",
+      "duration": "10 - 20 分钟/局",
+      "installed": true,
+      "ready": true,
+      "source": "multimode_hub",
+      "entryMap": "eft_soccer_b4",
+      "availableMaps": [
+        "eft_soccer_b4",
+        "eft_streetball_v6",
+        "eft_office_v2",
+        "eft_pit",
+        "eft_spacecargo_v1r",
+        "eft_hallwars_v3",
+        "eft_dev_v1",
+        "eft_miniputt_v1r",
+        "eft_sc_oddball_arena_v1",
+        "xft_skyteenagers_spartv"
+      ],
+      "mapCount": 10,
+      "playCount": 0,
+      "summary": "无规则美式橄榄球物理乱斗！红犀牛队与蓝公牛队飞身扑救、冲撞肉搏、抢夺强化球达阵得分！",
+      "overview": "将橄榄球送入敌方球门即可得分。奔跑会随时间不断加速，高速时按住右键冲撞对手、按左键出拳/飞扑、按 E 拾取恶搞道具，还能触发闪电球、重力球、冰霜球等 10 种强化球状态！",
+      "description": "无规则美式橄榄球物理乱斗！红犀牛队与蓝公牛队飞身扑救、冲撞肉搏、抢夺强化球达阵得分！",
+      "tags": [
+        "物理乱斗",
+        "团队竞技",
+        "已汉化"
+      ],
+      "commands": [
+        {
+          "key": "左键/右键",
+          "label": "出拳 / 冲撞传球"
+        },
+        {
+          "key": "ALT/CTRL",
+          "label": "飞扑 / 高跳"
+        },
+        {
+          "key": "!rtv",
+          "label": "换模式"
+        }
+      ],
+      "tips": [
+        "高速奔跑时按住右键可冲撞对手，持球按右键传球。",
+        "按 ALT 键飞身扑救，静止按住 CTRL 可蓄力高跳。"
+      ],
+      "previewImage": "assets/images/covers/extremefootballthrowdown.jpg",
+      "backgroundImage": "assets/images/covers/extremefootballthrowdown.jpg",
+      "workshopId": "104625632"
     }
   }
 };
