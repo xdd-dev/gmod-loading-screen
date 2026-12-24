@@ -40,17 +40,50 @@ window.LOADING_CONFIG = {
   "mapImages": {
     "gm_construct": "assets/images/thumb/sandbox_construct.jpg",
     "gm_flatgrass": "assets/images/thumb/sandbox_construct.jpg",
-    "bw_island_v1": "assets/images/covers/bedwars.jpg",
+    "bw_island_v1": "assets/images/thumb/bedwars_island.jpg",
     "gm_construct_backrooms": "assets/images/thumb/gm_construct_backrooms.jpg",
     "wa_harmonics_b1": "assets/images/thumb/wa_harmonics_b1.jpg",
     "jazz_bar": "assets/images/thumb/jazz_bg.jpg",
-    "wl_kitchen": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
-    "wl_factory": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
-    "wl_highway": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
-    "wl_metro": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
-    "wl_pool": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+    "wl_kitchen": "assets/images/thumb/wl_kitchen.jpg",
+    "wl_factory": "assets/images/thumb/wl_factory.jpg",
+    "wl_highway": "assets/images/thumb/wl_highway.jpg",
+    "wl_metro": "assets/images/thumb/wl_metro.jpg",
+    "wl_pool": "assets/images/thumb/wl_pool.jpg",
     "gm_tinychristmas_v1": "assets/images/thumb/toys_christmas.jpg",
-    "dvs_ocean": "assets/images/thumb/dvs_ocean.jpg"
+    "dvs_ocean": "assets/images/thumb/dvs_ocean.jpg",
+    "deathrun_cb_egypt_v1": "https://images.steamusercontent.com/ugc/688223740137404407/BE714B18E12CA6E3EA25FFDC9A99A80EB07BCC78/",
+    "deathrun_classic": "https://images.steamusercontent.com/ugc/255967091013685270/E91D1E8B54010AFF9A828083E7E2371E76F86DD0/",
+    "deathrun_family_guy": "https://images.steamusercontent.com/ugc/688223740138338730/14BE8AD9556A94C32E9FFCFD45943BC554DA1345/",
+    "deathrun_goldfever": "https://images.steamusercontent.com/ugc/688223740183386582/DDBFD38EF6338E08D621F3B2A50F4A963854BF57/",
+    "deathrun_helix_b8": "https://images.steamusercontent.com/ugc/688223410082048665/CB4C37929314BAB3C8A5EB745D05627132EB73F3/",
+    "deathrun_holyshit_stable4": "https://images.steamusercontent.com/ugc/643244950443232451/968DB67E03D3138DE415AA4514BBB2142BFA9D2C/",
+    "deathrun_iceworld_v2fix": "https://images.steamusercontent.com/ugc/688223410087152532/DCB3BBBB67A9A693CB7F3E6ADFA08CB5E4354D48/",
+    "deathrun_industrial": "https://images.steamusercontent.com/ugc/504701728553795333/B675A18DD9EE931AD16AD8DF7CBFFDBFEDC7500C/",
+    "deathrun_marioworld_finalob": "https://images.steamusercontent.com/ugc/667958225428192249/E20208A02D4A25C76B267F5F824E184CC4F0BD96/",
+    "deathrun_office": "https://images.steamusercontent.com/ugc/719789022270357720/4803BCAC629F8DAF79CA41B79E09F4CBDAA3E6DE/",
+    "deathrun_pacman": "https://images.steamusercontent.com/ugc/923669046621948538/DE4ECAFB8ACF59918DC045676AB7608978CB1773/",
+    "deathrun_parking_garage_v4": "https://images.steamusercontent.com/ugc/529544281343473552/9A24A5FF716B5FED3C6788408BA2D9444197ED6B/",
+    "deathrun_poker_final5": "https://images.steamusercontent.com/ugc/504701728566381532/B675A18DD9EE931AD16AD8DF7CBFFDBFEDC7500C/",
+    "deathrun_portal": "https://images.steamusercontent.com/ugc/983359829368190982/75190B53E12206EC5261A17F28F10931AB79EFC9/",
+    "deathrun_portal_v2": "https://images.steamusercontent.com/ugc/85967807155187981/C438ABA0359B10C50FD47F16590086E60DDE8776/",
+    "deathrun_simpsons_finalfix": "https://images.steamusercontent.com/ugc/25115216735995095/8FEFCEBB2B84CFA230CA36FB2E00FB9F92C76090/",
+    "deathrun_sonic_fix": "https://images.steamusercontent.com/ugc/643244950440779898/541A677593CCAD0A9C54B3FDC0A613E09F5F734F/",
+    "deathrun_spongebob_finalfix2": "https://images.steamusercontent.com/ugc/642120405104098734/3F8B52A0376E9789576F374AEF0F013793A9B2B9/",
+    "deathrun_static_final": "https://images.steamusercontent.com/ugc/450664594550867397/FCFEDBA0B7A273A4DD4692A80D996C46ACBE6D7D/",
+    "deathrun_wood": "https://images.steamusercontent.com/ugc/529544281348506027/77F006BC57AC7054B9963DABA32E2D0A6B426EB9/",
+    "eft_dev_v1": "https://images.steamusercontent.com/ugc/259337077217054902/048A8F7A922F49DF3E66EE67B52149781FD4FB10/",
+    "eft_hallwars_v3": "https://images.steamusercontent.com/ugc/218816086533057366/4FCB1F4CCA14D359638C0CBF540BD11D39787A81/",
+    "eft_miniputt_v1r": "https://images.steamusercontent.com/ugc/3318334931060032631/01AC52851B4F574884DDF4B5BB9206D9E1A6BA94/",
+    "eft_office_v2": "https://images.steamusercontent.com/ugc/264962703187248461/A7EED7F89C344185485A822F246C4CAF6B74BEBF/",
+    "eft_pit": "https://images.steamusercontent.com/ugc/1082263151557515639/6699B60AECC11633E23684556CA19E39FE0AADFA/",
+    "eft_sc_oddball_arena_v1": "https://images.steamusercontent.com/ugc/261593580306386912/9F878BB7A1B1B76FF4192AF7E911B1DE73710344/",
+    "eft_soccer_b4": "https://images.steamusercontent.com/ugc/88220420649520995/4ED73467D96A51CC0FBE3FDE22FD538A8D5DA0EC/",
+    "eft_spacecargo_v1r": "https://images.steamusercontent.com/ugc/3317210590935831296/558C3F90DE73067DAEEF4083904FAF3798D800B3/",
+    "eft_streetball_v6": "https://images.steamusercontent.com/ugc/389923815251518670/D862FE1F301B463EA5397AD59B328F037F17D941/",
+    "ttt_67thway_v3": "https://images.steamusercontent.com/ugc/794059098597434351/A48F5091CC91797D3311448512244AA1BA757992/",
+    "ttt_cluedo_b5": "https://images.steamusercontent.com/ugc/685966454613735596/A2D02F10375279BDB9F39ECE3202FA2761D39F70/",
+    "ttt_roy_the_ship": "https://images.steamusercontent.com/ugc/560958363889600852/2FC61069D3FD247A3A518477C5729C8F60F7C218/",
+    "xft_skyteenagers_spartv": "https://images.steamusercontent.com/ugc/846968147936166537/1478560F99EC90A1880648A249FEA83992787971/"
   },
   "mapPrefixToMode": [
     {
@@ -310,7 +343,7 @@ window.LOADING_CONFIG = {
         "商店仅在各自队伍出生点的购买区域内才可正常购买道具。",
         "前期优先用方块围住己方床铺，再争夺中岛高级资源。"
       ],
-      "previewImage": "assets/images/covers/bedwars.jpg",
+      "previewImage": "assets/images/thumb/bedwars_island.jpg",
       "backgroundImage": "assets/images/covers/bedwars.jpg",
       "workshopId": "2802589859"
     },
@@ -634,7 +667,7 @@ window.LOADING_CONFIG = {
         "本模式拥有 5 张地图，在 RTV 选中老鼠大乱斗后会进入阶段二选图投票！",
         "善用体积优势钻缝隙和利用地形障碍甩开追兵。"
       ],
-      "previewImage": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+      "previewImage": "assets/images/thumb/wl_kitchen.jpg",
       "backgroundImage": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
       "workshopId": "3856118868"
     },
@@ -868,7 +901,7 @@ window.LOADING_CONFIG = {
         "当前服务器暂未安装 deathrun_* 地图，暂不参与 RTV 投票。"
       ],
       "previewImage": "assets/images/covers/deathrun.jpg",
-      "backgroundImage": "assets/images/covers/deathrun.jpg",
+      "backgroundImage": "assets/images/covers/deathrun.jpg?v=20261224_v4",
       "workshopId": ""
     },
     "terrortown": {
@@ -1076,7 +1109,7 @@ window.LOADING_CONFIG = {
         "按 ALT 键飞身扑救，静止按住 CTRL 可蓄力高跳。"
       ],
       "previewImage": "assets/images/covers/extremefootballthrowdown.jpg",
-      "backgroundImage": "assets/images/covers/extremefootballthrowdown.jpg",
+      "backgroundImage": "assets/images/covers/extremefootballthrowdown.jpg?v=20261224_v4",
       "workshopId": "104625632"
     }
   }
