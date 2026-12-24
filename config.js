@@ -44,11 +44,11 @@ window.LOADING_CONFIG = {
     "gm_construct_backrooms": "assets/images/thumb/gm_construct_backrooms.jpg",
     "wa_harmonics_b1": "assets/images/thumb/wa_harmonics_b1.jpg",
     "jazz_bar": "assets/images/thumb/jazz_bg.jpg",
-    "wl_kitchen": "assets/images/covers/ratworldlab.jpg",
-    "wl_factory": "assets/images/covers/ratworldlab.jpg",
-    "wl_highway": "assets/images/covers/ratworldlab.jpg",
-    "wl_metro": "assets/images/covers/ratworldlab.jpg",
-    "wl_pool": "assets/images/covers/ratworldlab.jpg",
+    "wl_kitchen": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+    "wl_factory": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+    "wl_highway": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+    "wl_metro": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+    "wl_pool": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
     "gm_tinychristmas_v1": "assets/images/thumb/toys_christmas.jpg",
     "dvs_ocean": "assets/images/thumb/dvs_ocean.jpg"
   },
@@ -634,8 +634,8 @@ window.LOADING_CONFIG = {
         "本模式拥有 5 张地图，在 RTV 选中老鼠大乱斗后会进入阶段二选图投票！",
         "善用体积优势钻缝隙和利用地形障碍甩开追兵。"
       ],
-      "previewImage": "assets/images/covers/ratworldlab.jpg",
-      "backgroundImage": "assets/images/covers/ratworldlab.jpg",
+      "previewImage": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
+      "backgroundImage": "assets/images/covers/ratworldlab.jpg?v=20261224_v6",
       "workshopId": "3856118868"
     },
     "toysvscat": {
