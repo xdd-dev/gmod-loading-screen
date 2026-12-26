@@ -52,10 +52,73 @@ window.LOADING_CONFIG = {
     "gm_tinychristmas_v1": "assets/images/thumb/toys_christmas.jpg",
     "dvs_ocean": "assets/images/thumb/dvs_ocean.jpg"
   },
+  "mapToMode": {
+    "gm_construct": "sandbox",
+    "gm_flatgrass": "sandbox",
+    "bw_fang_outpost": "mc_bedwars",
+    "bw_island_v1": "mc_bedwars",
+    "bw_ivory_castle": "mc_bedwars",
+    "bw_obelisk": "mc_bedwars",
+    "gm_construct_backrooms": "backrooms_survival",
+    "wa_harmonics_b1": "garryware13",
+    "jazz_bar": "jazztronauts",
+    "wl_factory": "ratworldlab",
+    "wl_highway": "ratworldlab",
+    "wl_kitchen": "ratworldlab",
+    "wl_metro": "ratworldlab",
+    "wl_pool": "ratworldlab",
+    "gm_tinychristmas_v1": "toysvscat",
+    "deathrun_cb_egypt_v1": "deathrun",
+    "deathrun_classic": "deathrun",
+    "deathrun_family_guy": "deathrun",
+    "deathrun_goldfever": "deathrun",
+    "deathrun_helix_b8": "deathrun",
+    "deathrun_holyshit_stable4": "deathrun",
+    "deathrun_iceworld_v2fix": "deathrun",
+    "deathrun_industrial": "deathrun",
+    "deathrun_marioworld_finalob": "deathrun",
+    "deathrun_office": "deathrun",
+    "deathrun_pacman": "deathrun",
+    "deathrun_parking_garage_v4": "deathrun",
+    "deathrun_poker_final5": "deathrun",
+    "deathrun_portal": "deathrun",
+    "deathrun_portal_v2": "deathrun",
+    "deathrun_simpsons_finalfix": "deathrun",
+    "deathrun_sonic_fix": "deathrun",
+    "deathrun_spongebob_finalfix2": "deathrun",
+    "deathrun_static_final": "deathrun",
+    "deathrun_wood": "deathrun",
+    "ttt_67thway_v3": "terrortown",
+    "ttt_cluedo_b5": "terrortown",
+    "ttt_roy_the_ship": "terrortown",
+    "eft_dev_v1": "extremefootballthrowdown",
+    "eft_hallwars_v3": "extremefootballthrowdown",
+    "eft_miniputt_v1r": "extremefootballthrowdown",
+    "eft_office_v2": "extremefootballthrowdown",
+    "eft_pit": "extremefootballthrowdown",
+    "eft_sc_oddball_arena_v1": "extremefootballthrowdown",
+    "eft_soccer_b4": "extremefootballthrowdown",
+    "eft_spacecargo_v1r": "extremefootballthrowdown",
+    "eft_streetball_v6": "extremefootballthrowdown",
+    "xft_skyteenagers_spartv": "extremefootballthrowdown",
+    "gmf_stadium_11v11": "gmfootball",
+    "gmf_stadium_8v8": "gmfootball",
+    "gmf_training_4v4": "gmfootball",
+    "gmf_training_6v6": "gmfootball",
+    "baldi_school": "baldi",
+    "ph_office": "prop_hunt",
+    "ph_restaurant_2014": "prop_hunt",
+    "ph_school": "prop_hunt",
+    "fm_bastion": "flood",
+    "fm_fishtank": "flood",
+    "fm_potop_fudo": "flood",
+    "fm_septic": "flood",
+    "dvs_ocean": "diversvssharks"
+  },
   "mapPrefixToMode": [
     {
       "prefix": "bw_",
-      "mode": "bedwars"
+      "mode": "mc_bedwars"
     },
     {
       "prefix": "br_",
@@ -100,6 +163,46 @@ window.LOADING_CONFIG = {
     {
       "prefix": "dr_",
       "mode": "deathrun"
+    },
+    {
+      "prefix": "eft_",
+      "mode": "extremefootballthrowdown"
+    },
+    {
+      "prefix": "xft_",
+      "mode": "extremefootballthrowdown"
+    },
+    {
+      "prefix": "gmf_",
+      "mode": "gmfootball"
+    },
+    {
+      "prefix": "mu_",
+      "mode": "murder"
+    },
+    {
+      "prefix": "md_",
+      "mode": "murder"
+    },
+    {
+      "prefix": "murder_",
+      "mode": "murder"
+    },
+    {
+      "prefix": "baldi_",
+      "mode": "baldi"
+    },
+    {
+      "prefix": "ph_",
+      "mode": "prop_hunt"
+    },
+    {
+      "prefix": "fm_",
+      "mode": "flood"
+    },
+    {
+      "prefix": "flood_",
+      "mode": "flood"
     },
     {
       "prefix": "ttt_",
@@ -150,6 +253,7 @@ window.LOADING_CONFIG = {
     "躲猫猫增强版 (prop hunt: enhanced)": "prop_hunt",
     "物品猎人": "prop_hunt",
     "flood": "flood",
+    "洪水模式 (flood)": "flood",
     "洪水模式": "flood",
     "bedwars": "bedwars",
     "diversvssharks": "diversvssharks",
@@ -162,7 +266,7 @@ window.LOADING_CONFIG = {
   "modes": {
     "mc_bedwars": {
       "id": "mc_bedwars",
-      "badge": "GM",
+      "badge": "BW",
       "name": "起床战争",
       "subtitle": "MC BedWars · MineMod 物品栏与团队对抗",
       "category": "团队 PVP",
@@ -180,7 +284,7 @@ window.LOADING_CONFIG = {
         "bw_obelisk"
       ],
       "mapCount": 4,
-      "playCount": 2,
+      "playCount": 9,
       "summary": "深度集成 MineMod 的全新起床战争！真实 MC 生存背包、铁/金/钻/绿宝石掉落物、商人 NPC 与团队升级对抗。",
       "overview": "按地图点位动态激活 2~8 支队伍并自动均分人数。使用 MineMod 原生方块、工具与护甲槽，靠近商人按 E 购买装备与全队升级，守护己方床铺并淘汰所有对手！",
       "description": "深度集成 MineMod 的全新起床战争！真实 MC 生存背包、铁/金/钻/绿宝石掉落物、商人 NPC 与团队升级对抗。",
@@ -228,23 +332,23 @@ window.LOADING_CONFIG = {
       "commands": [
         {
           "key": "E",
-          "label": "与基地商人 "
+          "label": "商人商店"
         },
         {
           "key": "F2",
-          "label": "等待阶段选择"
+          "label": "选队"
         },
         {
-          "key": "F4",
-          "label": "画面光影与按"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "购买的永久护甲死亡重生会自动穿回护甲槽，宝剑与消耗品死亡清空。",
         "管理员可输入 !bwedit 进入点位蓝图编辑模式（方块对齐 + F1 配置面板）。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/thumb/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_mc_bedwars.jpg",
+      "backgroundImage": "assets/images/covers/mc_bedwars.jpg",
       "workshopId": "3863099065"
     },
     "garryware13": {
@@ -264,7 +368,7 @@ window.LOADING_CONFIG = {
         "wa_harmonics_b1"
       ],
       "mapCount": 1,
-      "playCount": 0,
+      "playCount": 1,
       "summary": "节奏极快的瓦里奥制造风格小游戏合集！每轮只有几秒，紧盯屏幕指令完成挑战赢取高分。",
       "overview": "游戏会连续抛出各种意想不到的趣味微型挑战（如躲避坠物、精准射击、站上指定色块、算术问答、保持静止等），反应越快、连胜越多，分数越高！",
       "description": "节奏极快的瓦里奥制造风格小游戏合集！每轮只有几秒，紧盯屏幕指令完成挑战赢取高分。",
@@ -323,8 +427,8 @@ window.LOADING_CONFIG = {
         "一定先看清屏幕中央指令再动！有些关卡要求“不要移动”或“不要看某处”。",
         "本模式已关闭原生切图投票，想换模式直接输入 !rtv 即可。"
       ],
-      "previewImage": "assets/images/thumb/wa_harmonics_b1.jpg",
-      "backgroundImage": "assets/images/wa_harmonics_b1.jpg",
+      "previewImage": "assets/images/thumb/cover_garryware13.jpg",
+      "backgroundImage": "assets/images/covers/garryware13.jpg",
       "workshopId": "2916950308"
     },
     "ratworldlab": {
@@ -407,8 +511,8 @@ window.LOADING_CONFIG = {
         "本模式拥有 5 张地图，在 RTV 选中老鼠大乱斗后会进入阶段二选图投票！",
         "善用体积优势钻缝隙和利用地形障碍甩开追兵。"
       ],
-      "previewImage": "assets/images/thumb/wl_kitchen.jpg",
-      "backgroundImage": "assets/images/wl_kitchen.jpg",
+      "previewImage": "assets/images/thumb/cover_ratworldlab.jpg",
+      "backgroundImage": "assets/images/covers/ratworldlab.jpg",
       "workshopId": "3856118868"
     },
     "deathrun": {
@@ -447,7 +551,7 @@ window.LOADING_CONFIG = {
         "deathrun_wood"
       ],
       "mapCount": 20,
-      "playCount": 0,
+      "playCount": 1,
       "summary": "跑酷者冲刺闯关、死神操控致命机关！已内置 20 张热门死亡跑酷地图与汉化框架。",
       "overview": "少数玩家扮演死神在玻璃廊道中触发各类陷阱，其余跑酷者凭借身法与连跳冲破障碍，抵达终点反杀死神即可赢得胜利。",
       "description": "跑酷者冲刺闯关、死神操控致命机关！已内置 20 张热门死亡跑酷地图与汉化框架。",
@@ -505,8 +609,8 @@ window.LOADING_CONFIG = {
       "tips": [
         "当前服务器已内置 20 张热门 deathrun_* / dr_* 地图，投票选中本模式后可再选地图。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_deathrun.jpg",
+      "backgroundImage": "assets/images/covers/deathrun.jpg",
       "workshopId": ""
     },
     "terrortown": {
@@ -586,13 +690,13 @@ window.LOADING_CONFIG = {
       "tips": [
         "当前服务器已内置 3 张经典 ttt_* 地图，投票选中本模式后可再选地图。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_terrortown.jpg",
+      "backgroundImage": "assets/images/covers/terrortown.jpg",
       "workshopId": ""
     },
     "extremefootballthrowdown": {
       "id": "extremefootballthrowdown",
-      "badge": "GM",
+      "badge": "EF",
       "name": "极限橄榄球大乱斗",
       "subtitle": "Extreme Football Throwdown · 无规则暴力橄榄球",
       "category": "竞技 PVP",
@@ -660,27 +764,27 @@ window.LOADING_CONFIG = {
       "commands": [
         {
           "key": "左键/右键",
-          "label": "近战出拳"
+          "label": "出拳/冲撞"
         },
         {
-          "key": "ALT/CTRL",
-          "label": "飞身扑救"
+          "key": "ALT",
+          "label": "飞扑"
         },
         {
-          "key": "E/R",
-          "label": "拾取场内道具"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "当前服务器已内置 10 张热门橄榄球地图且已完成简体中文汉化，投票选中本模式后可再选地图。"
       ],
-      "previewImage": "/api/asset/addons/extremefootballthrowdown/gamemodes/extremefootballthrowdown/backgrounds/09000d5d82bc0e2f_gallery_600.jpg",
-      "backgroundImage": "/api/asset/addons/extremefootballthrowdown/gamemodes/extremefootballthrowdown/backgrounds/09000d5d82bc0e2f_gallery_600.jpg",
+      "previewImage": "assets/images/thumb/cover_extremefootballthrowdown.jpg",
+      "backgroundImage": "assets/images/covers/extremefootballthrowdown.jpg",
       "workshopId": "104625632"
     },
     "gmfootball": {
       "id": "gmfootball",
-      "badge": "GM",
+      "badge": "GF",
       "name": "GM 足球",
       "subtitle": "GM Football · 第三人称真实物理足球",
       "category": "竞技 PVP",
@@ -698,10 +802,10 @@ window.LOADING_CONFIG = {
         "gmf_training_6v6"
       ],
       "mapCount": 4,
-      "playCount": 2,
-      "summary": "第三人称真实物理足球对抗！蓄力射门、甩鼠标拉出弧线球、花式过人与门将飞身扑救，已完整汉化。",
+      "playCount": 4,
+      "summary": "第三人称真实物理足球对抗！蓄力射门、按住中键拉出大角度旋转球、花式过人与门将飞身扑救，已完整汉化。",
       "overview": "支持 4v4、6v6、8v8、11v11 多种阵型与完整足球规则（界外球、角球、任意球、点球、犯规与红黄牌）。按 F2 选择场上位置、自定义球衣与球员形象，按 F4 准备即可开赛！",
-      "description": "第三人称真实物理足球对抗！蓄力射门、甩鼠标拉出弧线球、花式过人与门将飞身扑救，已完整汉化。",
+      "description": "第三人称真实物理足球对抗！蓄力射门、按住中键拉出大角度旋转球、花式过人与门将飞身扑救，已完整汉化。",
       "tags": [
         "真实物理",
         "团队竞技",
@@ -724,7 +828,7 @@ window.LOADING_CONFIG = {
       "keybinds": [
         {
           "key": "左键 / 中键",
-          "desc": "蓄力传球或射门（上甩挑高、左右甩弧线）/ 挑射"
+          "desc": "蓄力传球或射门（上甩挑高）/ 按住中键蓄力并左右移调方向，松开踢出旋转球"
         },
         {
           "key": "右键 + WASD",
@@ -741,29 +845,29 @@ window.LOADING_CONFIG = {
       ],
       "commands": [
         {
-          "key": "左键/中键",
-          "label": "蓄力传球或射"
+          "key": "F2",
+          "label": "选位置"
         },
         {
-          "key": "右键 + WASD",
-          "label": "花式过人动作"
+          "key": "F4",
+          "label": "准备"
         },
         {
-          "key": "F2/F4",
-          "label": "选位置与球队"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "按 F2 选择位置加入主队或客队，管理员可在 F2 菜单直接开赛，或全员按 F4 准备自动开赛。",
         "热身阶段按 Q 可以随时召唤自己的练习足球熟悉脚感。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/thumb/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_gmfootball.jpg",
+      "backgroundImage": "assets/images/covers/gmfootball.jpg",
       "workshopId": "3861461406"
     },
     "murder": {
       "id": "murder",
-      "badge": "GM",
+      "badge": "MU",
       "name": "谋杀模式",
       "subtitle": "Murder · 暗影潜行与线索推理",
       "category": "社交推理",
@@ -780,7 +884,7 @@ window.LOADING_CONFIG = {
         "ttt_roy_the_ship"
       ],
       "mapCount": 3,
-      "playCount": 1,
+      "playCount": 3,
       "summary": "经典社交推理暗杀玩法！凶手潜行狩猎并伪装身份，平民搜集线索凑齐手枪反杀真凶，已完整汉化。",
       "overview": "每局随机产生一名携带小刀的凶手、一名暗持马格南手枪的平民与若干普通平民。平民通过收集场景线索获取手枪并揪出凶手，凶手则需利用飞刀、脚步追踪与尸体伪装将所有人暗中清除。",
       "description": "经典社交推理暗杀玩法！凶手潜行狩猎并伪装身份，平民搜集线索凑齐手枪反杀真凶，已完整汉化。",
@@ -824,28 +928,28 @@ window.LOADING_CONFIG = {
       "commands": [
         {
           "key": "E",
-          "label": "拾取线索"
+          "label": "搜线索"
         },
         {
           "key": "Q",
-          "label": "快捷语音轮盘"
+          "label": "语音轮盘"
         },
         {
-          "key": "F/F2",
-          "label": "开关手电筒"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "平民误杀无辜同伴会导致屏幕短暂变黑并掉落手枪，开枪前请确认目标！",
         "凶手长时间未击杀会散发黑雾暴露邪恶气息，需要把握时机出手。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/thumb/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_murder.jpg",
+      "backgroundImage": "assets/images/covers/murder.jpg",
       "workshopId": "187073946"
     },
     "prop_hunt": {
       "id": "prop_hunt",
-      "badge": "GM",
+      "badge": "PH",
       "name": "物品猎人",
       "subtitle": "Prop Hunt · 变身场景道具伪装躲藏",
       "category": "欢乐躲猫猫",
@@ -862,7 +966,7 @@ window.LOADING_CONFIG = {
         "ph_school"
       ],
       "mapCount": 3,
-      "playCount": 0,
+      "playCount": 2,
       "summary": "经典物品猎人躲猫猫！躲藏者变身地图里的任意道具隐匿身形，猎人则需火眼金睛找出所有伪装者。",
       "overview": "开局准备阶段躲藏者可以对着场景中的箱子、椅子、杯子等道具按 E 变身并锁定角度隐藏；猎人解冻后搜寻全场，但打错普通道具会扣除自身血量。",
       "description": "经典物品猎人躲猫猫！躲藏者变身地图里的任意道具隐匿身形，猎人则需火眼金睛找出所有伪装者。",
@@ -906,28 +1010,28 @@ window.LOADING_CONFIG = {
       "commands": [
         {
           "key": "E",
-          "label": "变身为目标道"
+          "label": "变身"
         },
         {
           "key": "R",
-          "label": "锁定"
+          "label": "锁朝向"
         },
         {
           "key": "F3",
-          "label": "发送语音嘲讽"
+          "label": "嘲讽"
         }
       ],
       "tips": [
         "已内置餐厅、办公室、学校 3 张经典 ph_* 地图，投票选中本模式后可自由选图。",
         "选择小体积道具更容易隐藏，但血量也更低，注意走位与隐蔽。"
       ],
-      "previewImage": "/api/asset/addons/prop_hunt_enhanced/gamemodes/prop_hunt/backgrounds/bunkered.jpg",
-      "backgroundImage": "/api/asset/addons/prop_hunt_enhanced/gamemodes/prop_hunt/backgrounds/bunkered.jpg",
+      "previewImage": "assets/images/thumb/cover_prop_hunt.jpg",
+      "backgroundImage": "assets/images/covers/prop_hunt.jpg",
       "workshopId": "1758906555"
     },
     "flood": {
       "id": "flood",
-      "badge": "GM",
+      "badge": "FL",
       "name": "洪水模式",
       "subtitle": "Flood · 造船抗洪与海上混战",
       "category": "建造 PVP",
@@ -945,7 +1049,7 @@ window.LOADING_CONFIG = {
         "fm_septic"
       ],
       "mapCount": 4,
-      "playCount": 0,
+      "playCount": 6,
       "summary": "经典的造船抗洪大作战！在洪水涨潮前用道具搭建坚固战船，涨潮后击沉对手的船只坚持到最后。",
       "overview": "每回合分为建造、涨潮、混战与退潮四个阶段。用赚取的资金购买更结实的船体材料与强力武器，和队友或孤身一人在毒水洪流中笑到最后。",
       "description": "经典的造船抗洪大作战！在洪水涨潮前用道具搭建坚固战船，涨潮后击沉对手的船只坚持到最后。",
@@ -985,23 +1089,23 @@ window.LOADING_CONFIG = {
       "commands": [
         {
           "key": "Q",
-          "label": "船体与武器商"
+          "label": "造船商店"
         },
         {
-          "key": "左键/右键",
-          "label": "物理枪"
+          "key": "F6",
+          "label": "模式中心"
         },
         {
-          "key": "F6/!rtv",
-          "label": "多模式中心"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "已内置 4 张经典 fm_* 洪水地图，投票选中本模式后可自由选择地图。",
         "造船时记得用焊接工具（Weld）把所有船体部件牢牢固定在一起，防止涨潮散架。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/thumb/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_flood.jpg",
+      "backgroundImage": "assets/images/covers/flood.jpg",
       "workshopId": "474900236"
     },
     "bedwars": {
@@ -1060,8 +1164,8 @@ window.LOADING_CONFIG = {
       "tips": [
         "按 F6 打开多模式中心，或在聊天框输入 !rtv 发起全服模式投票。"
       ],
-      "previewImage": "assets/images/thumb/bedwars_island.jpg",
-      "backgroundImage": "assets/images/bedwars_island.jpg",
+      "previewImage": "assets/images/thumb/cover_bedwars.jpg",
+      "backgroundImage": "assets/images/covers/bedwars.jpg",
       "workshopId": ""
     },
     "diversvssharks": {
@@ -1136,8 +1240,8 @@ window.LOADING_CONFIG = {
         "潜水员建议背靠沉船或礁石与队友互相照应，避免落单被偷袭。",
         "鲨鱼可善用深水盲区与高速突进，从侧后方发动致命攻击。"
       ],
-      "previewImage": "assets/images/thumb/dvs_ocean.jpg",
-      "backgroundImage": "assets/images/dvs_ocean.jpg",
+      "previewImage": "assets/images/thumb/cover_diversvssharks.jpg",
+      "backgroundImage": "assets/images/covers/diversvssharks.jpg",
       "workshopId": "642264361"
     },
     "sandbox": {
@@ -1217,8 +1321,8 @@ window.LOADING_CONFIG = {
         "人齐后输入 !rtv 即可发起全服模式投票，切换至其他玩法。",
         "请文明建造，避免大量堆叠实体导致服务器卡顿。"
       ],
-      "previewImage": "assets/images/thumb/sandbox_construct.jpg",
-      "backgroundImage": "assets/images/sandbox_construct.jpg",
+      "previewImage": "assets/images/thumb/cover_sandbox.jpg",
+      "backgroundImage": "assets/images/covers/sandbox.jpg",
       "workshopId": ""
     },
     "backrooms_survival": {
@@ -1297,8 +1401,8 @@ window.LOADING_CONFIG = {
         "请调好游戏音量与亮度，声音线索是规避实体的重要依据。",
         "迷路时可留意墙面标识与队友报点，避免孤身深入死胡同。"
       ],
-      "previewImage": "assets/images/thumb/gm_construct_backrooms.jpg",
-      "backgroundImage": "assets/images/gm_construct_backrooms.jpg",
+      "previewImage": "assets/images/thumb/cover_backrooms_survival.jpg",
+      "backgroundImage": "assets/images/covers/backrooms_survival.jpg",
       "workshopId": "3821838552"
     },
     "jazztronauts": {
@@ -1377,8 +1481,8 @@ window.LOADING_CONFIG = {
         "切入本模式固定从 jazz_bar 大厅出发，直接在电车站选图即可开始行动。",
         "多看吧台公告板与 NPC 对话，完成指定物品收集奖励更丰厚。"
       ],
-      "previewImage": "assets/images/thumb/jazz_bg.jpg",
-      "backgroundImage": "assets/images/jazz_bg.jpg",
+      "previewImage": "assets/images/thumb/cover_jazztronauts.jpg",
+      "backgroundImage": "assets/images/covers/jazztronauts.jpg",
       "workshopId": "1452613192"
     },
     "toysvscat": {
@@ -1457,13 +1561,13 @@ window.LOADING_CONFIG = {
         "开局 30 秒猫在睡觉，趁这段时间尽快找到高处或隐蔽死角躲藏！",
         "本模式已完整汉化，按 F1 可随时查阅房间规则与按键说明。"
       ],
-      "previewImage": "assets/images/thumb/toys_christmas.jpg",
-      "backgroundImage": "assets/images/toys_christmas.jpg",
+      "previewImage": "assets/images/thumb/cover_toysvscat.jpg",
+      "backgroundImage": "assets/images/covers/toysvscat.jpg",
       "workshopId": "3858269659"
     },
     "baldi": {
       "id": "baldi",
-      "badge": "GM",
+      "badge": "BD",
       "name": "巴尔迪的基础教育",
       "subtitle": "Baldi's Basics · 校园恐怖解谜逃生",
       "category": "恐怖 PVE",
@@ -1521,24 +1625,24 @@ window.LOADING_CONFIG = {
       ],
       "commands": [
         {
-          "key": "E/Shift",
-          "label": "互动拾取与开"
+          "key": "E",
+          "label": "互动"
         },
         {
-          "key": "左键/右键",
-          "label": "当前道具"
+          "key": "Shift",
+          "label": "奔跑"
         },
         {
-          "key": "Alt/Space",
-          "label": "回头查看"
+          "key": "!rtv",
+          "label": "换模式"
         }
       ],
       "tips": [
         "在走廊奔跑被校长看到会被关禁闭，请善用教室与门后视野规避。",
         "被巴尔迪抓到前可用 BSODA 汽水或反听力磁带争取逃跑时间。"
       ],
-      "previewImage": "/api/asset/addons/baldis_basics/gamemodes/baldi/backgrounds/baldi_hall.jpg",
-      "backgroundImage": "/api/asset/addons/baldis_basics/gamemodes/baldi/backgrounds/baldi_hall.jpg",
+      "previewImage": "assets/images/thumb/cover_baldi.jpg",
+      "backgroundImage": "assets/images/covers/baldi.jpg",
       "workshopId": "3818651888"
     },
     "fazbearshunt": {
@@ -1611,8 +1715,8 @@ window.LOADING_CONFIG = {
         "时刻留意周围脚步声与机械异响，提前判断机械玩偶的靠近方向。",
         "当前服务器如暂未安装 fh_* 地图，添加对应地图后将自动就绪。"
       ],
-      "previewImage": "assets/images/thumb/fazbear_bg.jpg",
-      "backgroundImage": "assets/images/fazbear_bg.jpg",
+      "previewImage": "assets/images/thumb/cover_fazbearshunt.jpg",
+      "backgroundImage": "assets/images/covers/fazbearshunt.jpg",
       "workshopId": "3349811879"
     }
   }

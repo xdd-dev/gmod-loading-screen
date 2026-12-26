@@ -24,7 +24,7 @@
     modesById: {},
     mapTitles: mergeObj({}, cfg.mapTitles || {}),
     mapImages: mergeObj({}, cfg.mapImages || {}),
-    mapToMode: {},
+    mapToMode: mergeObj({}, cfg.mapToMode || {}),
     modeAliases: mergeObj({}, cfg.modeAliases || {}),
     liveSynced: false
   };
@@ -51,6 +51,7 @@
   var state = {
     gmodConnected: false,
     gmodOverride: null,
+    urlInitMode: "",
     filesTotal: 0,
     filesNeeded: 0,
     filesCompleted: 0,
@@ -193,14 +194,25 @@
     return params;
   }
 
-  function resolveModeId(gamemode, mapname) {
-    var gm = String(gamemode || "").trim().toLowerCase();
-    if (gm && store.modeAliases[gm] && store.modesById[store.modeAliases[gm]]) {
+  function matchGamemodeKey(rawGamemode) {
+    var gm = String(rawGamemode || "").trim().toLowerCase();
+    if (!gm) return null;
+    if (store.modeAliases[gm] && store.modesById[store.modeAliases[gm]]) {
       return store.modeAliases[gm];
     }
-    if (gm && store.modesById[gm]) {
+    if (store.modesById[gm]) {
       return gm;
     }
+    return null;
+  }
+
+  function resolveModeId(gamemode, mapname) {
+    var byGm = matchGamemodeKey(gamemode);
+    if (byGm) return byGm;
+
+    // 若 GMod 回调未传入有效模式名，但 URL 已携带 ?mode=<activeGamemode>，优先相信 URL 模式（避免如谋杀模式加载 ttt_* 地图被误判为 TTT）
+    var byUrl = matchGamemodeKey(state.urlInitMode);
+    if (byUrl) return byUrl;
 
     var map = String(mapname || "").trim().toLowerCase();
     if (map && store.mapToMode[map] && store.modesById[store.mapToMode[map]]) {
@@ -288,8 +300,9 @@
 
   function setPreviewAndBackground(modeObj, mapname) {
     var mapKey = String(mapname || "").trim().toLowerCase();
-    var previewSrc = store.mapImages[mapKey] || modeObj.previewImage || "assets/images/thumb/sandbox_construct.jpg";
-    var bgSrc = modeObj.backgroundImage || previewSrc;
+    // 严格以当前模式封面为准，确保卡片预览与全屏背景始终与当前玩法模式同步
+    var previewSrc = modeObj.previewImage || store.mapImages[mapKey] || "assets/images/thumb/cover_sandbox.jpg";
+    var bgSrc = modeObj.backgroundImage || modeObj.previewImage || "assets/images/covers/sandbox.jpg";
 
     // 卡片缩略图异步无阻塞加载，完成后淡入
     if (previewSrc !== lastPreviewSrc) {
@@ -302,7 +315,7 @@
       };
       thumbImg.onerror = function () {
         if (lastPreviewSrc !== previewSrc) return;
-        els.previewImg.src = "assets/images/thumb/sandbox_construct.jpg";
+        els.previewImg.src = "assets/images/thumb/cover_sandbox.jpg";
         els.previewImg.classList.remove("is-loading");
       };
       thumbImg.src = previewSrc;
@@ -316,6 +329,12 @@
         bgImg.onload = function () {
           if (lastBgSrc !== bgSrc) return;
           els.bgImage.style.backgroundImage = "url('" + bgSrc + "')";
+          els.bgImage.classList.add("is-loaded");
+        };
+        bgImg.onerror = function () {
+          if (lastBgSrc !== bgSrc) return;
+          var fallbackBg = previewSrc || "assets/images/covers/sandbox.jpg";
+          els.bgImage.style.backgroundImage = "url('" + fallbackBg + "')";
           els.bgImage.classList.add("is-loaded");
         };
         bgImg.src = bgSrc;
@@ -485,7 +504,11 @@
   // ===== GMod 官方回调接口 =====
   window.GameDetails = function (servername, serverurl, mapname, maxplayers, steamid, gamemode, volume, language) {
     state.gmodConnected = true;
-    state.gmodOverride = { servername: servername, gamemode: gamemode, mapname: mapname };
+    state.gmodOverride = {
+      servername: servername,
+      gamemode: gamemode || state.urlInitMode,
+      mapname: mapname
+    };
     stopDemo();
     applyScene(state.gmodOverride);
     setStage(0);
@@ -578,6 +601,7 @@
     var initMode = params.mode || params.gamemode || "";
     var initMap = params.map || params.mapname || "";
     var initServer = params.servername || params.server || "";
+    state.urlInitMode = initMode;
 
     var hasExplicitTarget = Boolean(initMode || initMap);
     applyScene({
