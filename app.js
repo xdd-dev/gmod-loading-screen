@@ -300,8 +300,8 @@
 
   function setPreviewAndBackground(modeObj, mapname) {
     var mapKey = String(mapname || "").trim().toLowerCase();
-    // 严格以当前模式封面为准，确保卡片预览与全屏背景始终与当前玩法模式同步
-    var previewSrc = modeObj.previewImage || store.mapImages[mapKey] || "assets/images/thumb/cover_sandbox.jpg";
+    // 右上角卡片优先显示当前正在加载的地图实景缩略图；全屏背景始终同步为当前模式封面
+    var previewSrc = store.mapImages[mapKey] || modeObj.previewImage || "assets/images/thumb/cover_sandbox.jpg";
     var bgSrc = modeObj.backgroundImage || modeObj.previewImage || "assets/images/covers/sandbox.jpg";
 
     // 卡片缩略图异步无阻塞加载，完成后淡入
@@ -315,7 +315,7 @@
       };
       thumbImg.onerror = function () {
         if (lastPreviewSrc !== previewSrc) return;
-        els.previewImg.src = "assets/images/thumb/cover_sandbox.jpg";
+        els.previewImg.src = modeObj.previewImage || "assets/images/thumb/cover_sandbox.jpg";
         els.previewImg.classList.remove("is-loading");
       };
       thumbImg.src = previewSrc;
