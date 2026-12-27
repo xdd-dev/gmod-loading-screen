@@ -6,7 +6,7 @@ window.LOADING_CONFIG = {
   "brandEyebrow": "测试服务器",
   "preferCustomEyebrow": false,
   "tipRotateIntervalMs": 6500,
-  "defaultPreviewMode": "mc_bedwars",
+  "defaultPreviewMode": "flood",
   "globalCommands": [
     {
       "key": "!rtv",
@@ -329,7 +329,7 @@ window.LOADING_CONFIG = {
         "bw_obelisk"
       ],
       "mapCount": 4,
-      "playCount": 9,
+      "playCount": 13,
       "summary": "深度集成 MineMod 的全新起床战争！真实 MC 生存背包、铁/金/钻/绿宝石掉落物、商人 NPC 与团队升级对抗。",
       "overview": "按地图点位动态激活 2~8 支队伍并自动均分人数。使用 MineMod 原生方块、工具与护甲槽，靠近商人按 E 购买装备与全队升级，守护己方床铺并淘汰所有对手！",
       "description": "深度集成 MineMod 的全新起床战争！真实 MC 生存背包、铁/金/钻/绿宝石掉落物、商人 NPC 与团队升级对抗。",
@@ -847,7 +847,7 @@ window.LOADING_CONFIG = {
         "gmf_training_6v6"
       ],
       "mapCount": 4,
-      "playCount": 4,
+      "playCount": 5,
       "summary": "第三人称真实物理足球对抗！蓄力射门、按住中键拉出大角度旋转球、花式过人与门将飞身扑救，已完整汉化。",
       "overview": "支持 4v4、6v6、8v8、11v11 多种阵型与完整足球规则（界外球、角球、任意球、点球、犯规与红黄牌）。按 F2 选择场上位置、自定义球衣与球员形象，按 F4 准备即可开赛！",
       "description": "第三人称真实物理足球对抗！蓄力射门、按住中键拉出大角度旋转球、花式过人与门将飞身扑救，已完整汉化。",
@@ -1094,7 +1094,7 @@ window.LOADING_CONFIG = {
         "fm_septic"
       ],
       "mapCount": 4,
-      "playCount": 6,
+      "playCount": 7,
       "summary": "经典的造船抗洪大作战！在洪水涨潮前用道具搭建坚固战船，涨潮后击沉对手的船只坚持到最后。",
       "overview": "每回合分为建造、涨潮、混战与退潮四个阶段。用赚取的资金购买更结实的船体材料与强力武器，和队友或孤身一人在毒水洪流中笑到最后。",
       "description": "经典的造船抗洪大作战！在洪水涨潮前用道具搭建坚固战船，涨潮后击沉对手的船只坚持到最后。",
